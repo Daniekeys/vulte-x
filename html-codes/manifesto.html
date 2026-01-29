@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vault-X Manifesto | The Anti-Bank</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Lexend+Mega:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd400",
+                        "electric-cyan": "#00f0ff",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0a0a0a",
+                        "brutalist-black": "#000000"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "mega": ["Lexend Mega", "sans-serif"]
+                    },
+                    borderWidth: {
+                        '4': '4px',
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px", 
+                        "lg": "2px", 
+                        "xl": "4px", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .neo-shadow {
+            box-shadow: 6px 6px 0px 0px #000000;
+        }
+        .neo-shadow-sm {
+            box-shadow: 3px 3px 0px 0px #000000;
+        }
+        .outline-text {
+            -webkit-text-stroke: 1.5px #000000;
+            color: transparent;
+        }
+        .kinetic-scroll {
+            white-space: nowrap;
+            overflow: hidden;
+            border-top: 4px solid #000;
+            border-bottom: 4px solid #000;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-brutalist-black dark:text-white transition-colors duration-200">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 bg-background-light dark:bg-background-dark border-b-4 border-brutalist-black px-6 md:px-12 py-4">
+<div class="max-w-[1440px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary border-2 border-brutalist-black flex items-center justify-center neo-shadow-sm">
+<span class="material-symbols-outlined font-bold">account_balance_wallet</span>
+</div>
+<h2 class="text-2xl font-black font-mega tracking-tighter uppercase">Vault-X</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="font-bold uppercase text-sm hover:underline decoration-primary decoration-4 underline-offset-4" href="#">Manifesto</a>
+<a class="font-bold uppercase text-sm hover:underline decoration-primary decoration-4 underline-offset-4" href="#">Vaults</a>
+<a class="font-bold uppercase text-sm hover:underline decoration-primary decoration-4 underline-offset-4" href="#">Network</a>
+<a class="font-bold uppercase text-sm hover:underline decoration-primary decoration-4 underline-offset-4" href="#">Devs</a>
+</nav>
+<button class="bg-primary border-2 border-brutalist-black px-6 py-2 font-black uppercase text-sm neo-shadow-sm hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                Join the Resistance
+            </button>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto px-6 md:px-12 py-12">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-0 border-4 border-brutalist-black">
+<div class="lg:col-span-8 p-8 md:p-16 border-b-4 lg:border-b-0 lg:border-r-4 border-brutalist-black flex flex-col justify-center">
+<h1 class="font-mega text-5xl md:text-8xl font-black leading-none uppercase tracking-tighter mb-8">
+                    Banks are a <span class="bg-primary px-2">legacy bug.</span><br/>
+                    We are the patch.
+                </h1>
+<p class="text-xl md:text-2xl font-medium max-w-2xl leading-relaxed">
+                    A neo-brutalist financial platform for digital nomads and creators. Radical transparency, borderless by design, and strictly anti-establishment.
+                </p>
+</div>
+<div class="lg:col-span-4 bg-primary p-8 flex flex-col items-center justify-center relative overflow-hidden min-h-[400px]">
+<!-- Abstract Geometric Shape -->
+<div class="absolute inset-0 opacity-20 flex items-center justify-center">
+<div class="w-64 h-64 border-4 border-brutalist-black rotate-45"></div>
+<div class="w-64 h-64 border-4 border-brutalist-black -rotate-12 absolute"></div>
+</div>
+<div class="z-10 text-center">
+<div class="text-7xl font-mega font-black outline-text mb-4">0.00%</div>
+<p class="font-black uppercase text-xl tracking-widest">Transaction Friction</p>
+<div class="mt-8 border-2 border-brutalist-black bg-white p-4 neo-shadow-sm">
+<span class="font-bold uppercase">System Status: Active</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Ticker Tape -->
+<div class="kinetic-scroll my-12 bg-brutalist-black text-white py-4 transform -rotate-1">
+<div class="flex gap-12 text-3xl font-black uppercase tracking-widest animate-none">
+<span>Decentralized Economy</span>
+<span class="text-primary">★</span>
+<span>No Borders</span>
+<span class="text-primary">★</span>
+<span>Total Privacy</span>
+<span class="text-primary">★</span>
+<span>Creator Equity</span>
+<span class="text-primary">★</span>
+<span>Decentralized Economy</span>
+</div>
+</div>
+<!-- Manifesto Philosophy -->
+<section class="mb-24">
+<div class="flex items-center gap-4 mb-12">
+<div class="h-1 bg-brutalist-black grow"></div>
+<h2 class="font-mega text-3xl font-black uppercase">The Anti-Bank Philosophy</h2>
+<div class="h-1 bg-brutalist-black w-24"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Point 01 -->
+<div class="border-4 border-brutalist-black p-8 bg-white dark:bg-neutral-900 neo-shadow">
+<div class="text-5xl font-mega font-black mb-6 text-electric-cyan">01.</div>
+<h3 class="text-2xl font-black uppercase mb-4">Decentralized by Nature</h3>
+<p class="text-lg leading-relaxed opacity-80">
+                        Traditional banks hold your money. We provide the infrastructure for you to hold your own. Your assets belong to you, not the system. No central point of failure.
+                    </p>
+<div class="mt-8 w-12 h-12 border-4 border-brutalist-black flex items-center justify-center bg-primary">
+<span class="material-symbols-outlined font-bold">hub</span>
+</div>
+</div>
+<!-- Point 02 -->
+<div class="border-4 border-brutalist-black p-8 bg-white dark:bg-neutral-900 neo-shadow">
+<div class="text-5xl font-mega font-black mb-6 text-electric-cyan">02.</div>
+<h3 class="text-2xl font-black uppercase mb-4">Borderless by Design</h3>
+<p class="text-lg leading-relaxed opacity-80">
+                        Geography is an outdated concept for the digital nomad. Move capital across continents in seconds, not days. Swift is dead. The future is instantaneous.
+                    </p>
+<div class="mt-8 w-12 h-12 border-4 border-brutalist-black flex items-center justify-center bg-primary">
+<span class="material-symbols-outlined font-bold">language</span>
+</div>
+</div>
+<!-- Point 03 -->
+<div class="border-4 border-brutalist-black p-8 bg-white dark:bg-neutral-900 neo-shadow">
+<div class="text-5xl font-mega font-black mb-6 text-electric-cyan">03.</div>
+<h3 class="text-2xl font-black uppercase mb-4">Creator-First Equity</h3>
+<p class="text-lg leading-relaxed opacity-80">
+                        The modern economy is built on creators. We offer wealth creation tools specifically designed for those who build, not those who extract.
+                    </p>
+<div class="mt-8 w-12 h-12 border-4 border-brutalist-black flex items-center justify-center bg-primary">
+<span class="material-symbols-outlined font-bold">token</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Large Quote Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
+<div class="order-2 lg:order-1">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-32 h-32 bg-electric-cyan -z-10 border-4 border-brutalist-black"></div>
+<div class="border-4 border-brutalist-black bg-white dark:bg-neutral-800 p-8 md:p-12 relative">
+<h4 class="text-4xl md:text-5xl font-mega font-black uppercase leading-tight">
+                            "Transparency is not a feature. It is the core protocol."
+                        </h4>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-cover bg-center border-4 border-brutalist-black" data-alt="Avatar of Vault-X Founder" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFq44O2qrarn3tbAnTvVSR8iku0kDjr97IBZsXlxBYG6LPJvRau53Pc8e_SzMKgQhpEhlrVl6aVJ4TXq6vqAGj3dD85EKuU_JfAUJU8X-OyYdfj2ajJeBJOWq5TD76N4dKMqsAcPVtmBHufGvr6nZj7d6_jrUVqlaLYnqeZq7e8FhTROZ38R5a9YX7uYublj_g7l0FiVLWBhTpd5yy4A71kF3Q2flYr0YfDQHb8V-16FpGPdYMLyPR33Tjt6OLlA0Tgi4csYJbs8nV');"></div>
+<div>
+<p class="font-black uppercase">The Architect</p>
+<p class="text-sm opacity-60">Lead Protocol Designer</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-6">
+<h2 class="text-4xl font-black font-mega uppercase underline decoration-primary decoration-8">Why Vault-X?</h2>
+<p class="text-xl leading-relaxed">
+                    Financial institutions are built on friction. They profit from delays, hidden fees, and complexity. We stripped away the legacy code to build a financial operating system that moves as fast as you do.
+                </p>
+<ul class="space-y-4 font-bold uppercase">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+                        No monthly maintenance fees
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+                        Real-time auditable reserves
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+                        Open-source core logic
+                    </li>
+</ul>
+</div>
+</section>
+<!-- Final CTA Grid -->
+<section class="border-4 border-brutalist-black bg-primary grid grid-cols-1 md:grid-cols-2">
+<div class="p-12 border-b-4 md:border-b-0 md:border-r-4 border-brutalist-black">
+<h3 class="text-4xl font-mega font-black uppercase mb-6">Ready to exit the legacy system?</h3>
+<p class="text-xl font-bold mb-8">Join 45,000+ digital nomads who have already swapped their traditional bank accounts for Vault-X.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-brutalist-black text-white px-8 py-4 font-black uppercase tracking-widest hover:bg-neutral-800 transition-colors">
+                        Create Account
+                    </button>
+<button class="bg-white text-brutalist-black border-2 border-brutalist-black px-8 py-4 font-black uppercase tracking-widest neo-shadow-sm hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                        Read Whitepaper
+                    </button>
+</div>
+</div>
+<div class="bg-white p-0 relative min-h-[300px] overflow-hidden">
+<div class="absolute inset-0 grid grid-cols-6 grid-rows-6 opacity-10">
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+<div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div><div class="border border-brutalist-black"></div>
+</div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Abstract neo-brutalist architectural pattern with yellow highlights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDH41XXoVZbgGLNQZ0Rtja9KLHeoSIKUvgflEE2hBbmCPj2gsOyMqV00GeNByCtZFW9zk1mXYqg7VJCTDnw8Z55wKqEimidCqXr8WgbXTe_4QQGohftwBZPvVh9l9jP94jyozQvodM2KXXeLRjE7AkfS3Vky_arMet4SxEVenNzPs1mkUMnPZ3jMERklasexHUVQVKoDBTpxmJtwC_8mjY5DNaHgbPAwyaWQ5odwTuyq5xlwmsQZ8dupl4bxKSDb2IQR1rfCIt0llzb');"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-brutalist-black text-white py-16 px-6 md:px-12">
+<div class="max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 bg-primary border-2 border-white flex items-center justify-center">
+<span class="material-symbols-outlined font-bold text-black">account_balance_wallet</span>
+</div>
+<h2 class="text-3xl font-black font-mega tracking-tighter uppercase">Vault-X</h2>
+</div>
+<p class="text-lg opacity-60 max-w-sm">
+                        Building the new financial frontier. Unregulated by borders, driven by creators.
+                    </p>
+</div>
+<div>
+<h5 class="font-black uppercase mb-6 text-primary">Protocol</h5>
+<ul class="space-y-4 font-bold text-sm">
+<li><a class="hover:text-electric-cyan" href="#">Governance</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Audit Logs</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Documentation</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Status</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-black uppercase mb-6 text-primary">Community</h5>
+<ul class="space-y-4 font-bold text-sm">
+<li><a class="hover:text-electric-cyan" href="#">Twitter</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Discord</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Github</a></li>
+<li><a class="hover:text-electric-cyan" href="#">Manifesto</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-12 border-t border-neutral-800 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs opacity-40 font-mono tracking-widest">© 2024 VAULT-X PROTOCOL // ALL RIGHTS DECENTRALIZED</p>
+<div class="flex gap-8 opacity-60 text-xs uppercase font-black">
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+<a href="#">Sitemap</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

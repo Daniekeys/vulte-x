@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vault-X | Product Features</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd400",
+                        "accent-cyan": "#00f0ff",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23200f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .neo-brutal-card {
+            border: 4px solid #000;
+            box-shadow: 6px 6px 0px 0px #000;
+            transition: all 0.1s ease;
+        }
+        .neo-brutal-card:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px #000;
+        }
+        .neo-brutal-button {
+            border: 3px solid #000;
+            box-shadow: 4px 4px 0px 0px #000;
+            transition: all 0.1s ease;
+        }
+        .neo-brutal-button:active {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px 0px #000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+            font-size: 32px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1d1a0c] dark:text-white antialiased">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b-4 border-black px-6 md:px-20 py-4">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-1 border-2 border-black">
+<svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 30.5736C16.7203 29.8826 20.2244 29.4783 24 29.4783C27.7756 29.4783 31.2797 29.8826 34.1739 30.5736C36.9144 31.2278 39.9967 32.7669 41.3563 33.8352L24.8486 7.36089C24.4571 6.73303 23.5429 6.73303 23.1514 7.36089L6.64374 33.8352C8.00331 32.7669 11.0856 31.2278 13.8261 30.5736Z" fill="black"></path>
+</svg>
+</div>
+<h1 class="text-2xl font-black uppercase tracking-tighter">Vault-X</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="font-bold hover:underline decoration-4 underline-offset-4" href="#">Features</a>
+<a class="font-bold hover:underline decoration-4 underline-offset-4" href="#">Pricing</a>
+<a class="font-bold hover:underline decoration-4 underline-offset-4" href="#">Security</a>
+<button class="neo-brutal-button bg-primary px-6 py-2 font-black uppercase text-sm">Join Now</button>
+</nav>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-6 py-12">
+<!-- Hero Section -->
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<h2 class="text-6xl md:text-8xl font-black leading-none uppercase tracking-tighter mb-6">
+                    Banking Without <span class="bg-accent-cyan px-2 border-2 border-black shadow-[4px_4px_0px_0px_#000]">Borders</span>
+</h2>
+<p class="text-xl font-bold text-black/70 dark:text-white/70 max-w-lg">
+                    A neo-brutalist financial platform built for the digital nomad generation. Organize, save, and spend with zero friction.
+                </p>
+</div>
+<div class="flex flex-col gap-4 w-full md:w-auto">
+<button class="neo-brutal-button bg-white dark:bg-zinc-800 px-8 py-4 font-black uppercase text-lg w-full">
+                    View Demo
+                </button>
+<button class="neo-brutal-button bg-primary px-8 py-4 font-black uppercase text-lg w-full">
+                    Open Account
+                </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Feature: Sub-accounts (Large Card) -->
+<div class="md:col-span-8 neo-brutal-card bg-white dark:bg-zinc-900 p-8 flex flex-col justify-between overflow-hidden relative">
+<div class="z-10">
+<span class="bg-black text-white px-3 py-1 text-xs font-black uppercase mb-6 inline-block">Popular</span>
+<h3 class="text-4xl font-black uppercase mb-4">Sub-accounts: Organize your hustle</h3>
+<p class="text-lg font-bold text-black/60 dark:text-white/60 max-w-md">Partition your funds for rent, travel, or equipment effortlessly. No more mental math.</p>
+</div>
+<div class="mt-12 flex gap-4 overflow-x-auto pb-4">
+<div class="min-w-[200px] neo-brutal-card bg-accent-cyan p-4">
+<p class="font-black uppercase text-xs mb-2">Travel Fund</p>
+<p class="text-2xl font-black">$4,200.00</p>
+</div>
+<div class="min-w-[200px] neo-brutal-card bg-primary p-4">
+<p class="font-black uppercase text-xs mb-2">Rent &amp; Utils</p>
+<p class="text-2xl font-black">$1,850.00</p>
+</div>
+<div class="min-w-[200px] neo-brutal-card bg-white p-4">
+<p class="font-black uppercase text-xs mb-2">New Camera</p>
+<p class="text-2xl font-black">$900.00</p>
+</div>
+</div>
+<div class="absolute -right-8 -top-8 opacity-10">
+<span class="material-symbols-outlined !text-[200px]">account_balance_wallet</span>
+</div>
+</div>
+<!-- Feature: Instant Tax -->
+<div class="md:col-span-4 neo-brutal-card bg-primary p-8 flex flex-col items-center text-center justify-center">
+<div class="bg-white border-4 border-black p-6 rounded-full mb-6 shadow-[4px_4px_0px_0px_#000]">
+<span class="material-symbols-outlined text-black">percent</span>
+</div>
+<h3 class="text-2xl font-black uppercase mb-2">Instant Tax Withholding</h3>
+<p class="font-bold text-black/80">Automatically set aside percentages so you never fear the taxman again.</p>
+<div class="mt-8 w-full bg-white border-4 border-black h-4 relative">
+<div class="absolute top-0 left-0 bg-black h-full w-1/3"></div>
+</div>
+<div class="flex justify-between w-full mt-2 font-black text-xs uppercase">
+<span>0%</span>
+<span>Set to 30%</span>
+<span>100%</span>
+</div>
+</div>
+<!-- Feature: Global Spend Cards -->
+<div class="md:col-span-4 neo-brutal-card bg-accent-cyan p-8">
+<h3 class="text-2xl font-black uppercase mb-4">Global Spend Cards</h3>
+<p class="font-bold text-black/80 mb-8">Spend anywhere, literally, with high-contrast physical and virtual cards.</p>
+<div class="neo-brutal-card bg-black p-6 aspect-[1.58/1] flex flex-col justify-between text-white rotate-3 hover:rotate-0 transition-transform cursor-pointer">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined">contactless</span>
+<span class="font-black italic text-xl uppercase">Vault-X</span>
+</div>
+<div>
+<p class="font-mono text-lg tracking-widest">**** **** **** 8821</p>
+<div class="flex justify-between items-end mt-4">
+<p class="font-black uppercase text-[10px]">Digital Nomad</p>
+<div class="flex -space-x-2">
+<div class="size-6 rounded-full bg-primary border-2 border-black"></div>
+<div class="size-6 rounded-full bg-accent-cyan border-2 border-black"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature: Multi-Currency -->
+<div class="md:col-span-8 neo-brutal-card bg-white dark:bg-zinc-900 p-8 flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<h3 class="text-4xl font-black uppercase mb-4">40+ Currencies</h3>
+<p class="text-lg font-bold text-black/60 dark:text-white/60">Hold, exchange, and receive payments in 40+ currencies with real market rates and zero markup.</p>
+<div class="grid grid-cols-4 gap-4 mt-8">
+<div class="neo-brutal-button bg-zinc-100 dark:bg-zinc-800 p-3 text-center font-black">USD</div>
+<div class="neo-brutal-button bg-zinc-100 dark:bg-zinc-800 p-3 text-center font-black">EUR</div>
+<div class="neo-brutal-button bg-zinc-100 dark:bg-zinc-800 p-3 text-center font-black">GBP</div>
+<div class="neo-brutal-button bg-zinc-100 dark:bg-zinc-800 p-3 text-center font-black">JPY</div>
+</div>
+</div>
+<div class="flex-1 w-full h-48 bg-center bg-no-repeat bg-cover neo-brutal-card" data-alt="Abstract world map in neo-brutalist style" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmJP4MrZEsigdlexua86uAQYKVGMFu4a5KGu7bpi64rGwnax7fItyyphQ4UOyVqM10KFv-DJhW4bx351OCkpZnSHPIfQuxatwsKYjYSPoDDL1zxKTn4Hjp4zu-gtXw4NhgT2TsyzXLSXdIDkcUfUovTfsSfVpKd6--_tT88iRcqnJBzKO9d7q0m9FiQfmQ4W3qqYzE43pNQGNme8Y4ntDRr5Y53U-tqJVJWnmA4kavoLkAfkzD62QGIPneiZbq4moK3fDTt36Zglax');">
+</div>
+</div>
+</div>
+<!-- Section Header -->
+<div class="mt-24 mb-12 flex flex-col items-center text-center">
+<h2 class="text-5xl font-black uppercase tracking-tighter mb-4">The Vault-X Advantage</h2>
+<div class="w-24 h-4 bg-primary border-4 border-black"></div>
+</div>
+<!-- Text Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="neo-brutal-card bg-white dark:bg-zinc-900 p-6">
+<span class="material-symbols-outlined mb-4">payments</span>
+<h4 class="text-xl font-black uppercase mb-2">No Hidden Fees</h4>
+<p class="font-bold text-black/60 dark:text-white/60">What you see is what you get. We hate surprises too.</p>
+</div>
+<div class="neo-brutal-card bg-white dark:bg-zinc-900 p-6">
+<span class="material-symbols-outlined mb-4">notifications_active</span>
+<h4 class="text-xl font-black uppercase mb-2">Real-time Alerts</h4>
+<p class="font-bold text-black/60 dark:text-white/60">Push notifications for every cent. Stay in control.</p>
+</div>
+<div class="neo-brutal-card bg-white dark:bg-zinc-900 p-6">
+<span class="material-symbols-outlined mb-4">currency_bitcoin</span>
+<h4 class="text-xl font-black uppercase mb-2">Crypto Ready</h4>
+<p class="font-bold text-black/60 dark:text-white/60">Bridge the gap between fiat and digital assets instantly.</p>
+</div>
+<div class="neo-brutal-card bg-white dark:bg-zinc-900 p-6">
+<span class="material-symbols-outlined mb-4">security</span>
+<h4 class="text-xl font-black uppercase mb-2">Military Grade</h4>
+<p class="font-bold text-black/60 dark:text-white/60">Your assets are protected by top-tier encryption tech.</p>
+</div>
+</div>
+<!-- Final CTA Section -->
+<section class="mt-24 neo-brutal-card bg-black p-12 text-center">
+<h2 class="text-5xl md:text-7xl font-black uppercase text-white mb-8 italic tracking-tighter">Ready to Upgrade?</h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="neo-brutal-button bg-primary px-12 py-6 text-2xl font-black uppercase">
+                    Get Started Now
+                </button>
+<button class="neo-brutal-button bg-white px-12 py-6 text-2xl font-black uppercase">
+                    Contact Sales
+                </button>
+</div>
+<p class="text-white/50 mt-10 font-bold uppercase tracking-widest text-sm">No credit card required to start.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t-4 border-black bg-white dark:bg-zinc-900 py-12 px-6">
+<div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary p-1 border-2 border-black">
+<svg class="w-6 h-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 30.5736C16.7203 29.8826 20.2244 29.4783 24 29.4783C27.7756 29.4783 31.2797 29.8826 34.1739 30.5736C36.9144 31.2278 39.9967 32.7669 41.3563 33.8352L24.8486 7.36089C24.4571 6.73303 23.5429 6.73303 23.1514 7.36089L6.64374 33.8352C8.00331 32.7669 11.0856 31.2278 13.8261 30.5736Z" fill="black"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black uppercase">Vault-X</h2>
+</div>
+<p class="max-w-xs font-bold text-black/60 dark:text-white/60">The new standard for global finance. Designed for builders, creators, and world-travelers.</p>
+</div>
+<div>
+<h5 class="font-black uppercase mb-4">Platform</h5>
+<ul class="space-y-2 font-bold text-black/60 dark:text-white/60">
+<li><a class="hover:text-black dark:hover:text-white" href="#">Cards</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">Vaults</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">API</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-black uppercase mb-4">Company</h5>
+<ul class="space-y-2 font-bold text-black/60 dark:text-white/60">
+<li><a class="hover:text-black dark:hover:text-white" href="#">About</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">Careers</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">Legal</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t-2 border-black/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-bold text-sm">© 2024 Vault-X Financial Corp.</p>
+<div class="flex gap-6">
+<a class="font-black uppercase text-xs" href="#">Twitter</a>
+<a class="font-black uppercase text-xs" href="#">Discord</a>
+<a class="font-black uppercase text-xs" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vault-X Creator Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ffd400",
+              "background-light": "#f8f8f5",
+              "background-dark": "#1a1a1a",
+              "neo-cyan": "#00f0ff",
+              "neo-magenta": "#ff00e5",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"],
+              "sans": ["Space Grotesk", "sans-serif"]
+            },
+            boxShadow: {
+              'neo': '4px 4px 0px 0px rgba(0,0,0,1)',
+              'neo-lg': '8px 8px 0px 0px rgba(0,0,0,1)',
+            },
+            borderWidth: {
+              '3': '3px',
+              '4': '4px',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .neo-border { border: 3px solid #000; }
+        .neo-shadow { box-shadow: 4px 4px 0px 0px #000; }
+        .neo-shadow-lg { box-shadow: 8px 8px 0px 0px #000; }
+        .neo-shadow-active:active { box-shadow: 0px 0px 0px 0px #000; transform: translate(4px, 4px); }
+        body { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-black dark:text-white font-display">
+<div class="flex min-h-screen overflow-x-hidden">
+<!-- Sidebar -->
+<aside class="w-72 bg-background-light dark:bg-background-dark border-r-4 border-black p-6 flex flex-col justify-between">
+<div class="flex flex-col gap-8">
+<!-- Brand -->
+<div class="flex items-center gap-3">
+<div class="neo-border bg-primary p-1 neo-shadow">
+<span class="material-symbols-outlined text-black !text-3xl">bolt</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tighter uppercase italic">Vault-X</h1>
+</div>
+<!-- Profile Info -->
+<div class="neo-border bg-white dark:bg-zinc-800 p-4 neo-shadow">
+<div class="flex items-center gap-3">
+<div class="size-10 neo-border bg-cover bg-center" data-alt="Cyberpunk style digital nomad avatar profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANUOQ-sSeOkPh68uyZTuoV7GY3YvmWymmG8g7vHVr4LqTpjInv3dV2w9fcVxJDaaB-G7FavnlKo3EfmL-S6jEpvC7mIqWryo1yGA-Qj8_NHX9qfagzie1kB-7A_Zyl1pE6GmPlN7FUXsncblDLnP4OtRjKUEIoHIZcLYM35SsoTbbHH5JBiGS-AjQQdhA_-_PLtgI7fuYXJujNNZ_by6Gt5dnw9dOd-vPRJmVQcXAM7zFDD68r9kYgyiVjXU2AAfHf5lNCP7Fbjuqx");'></div>
+<div class="flex flex-col">
+<p class="text-xs font-bold uppercase tracking-widest text-zinc-500">Creator</p>
+<p class="text-sm font-bold">@nomad_dev</p>
+</div>
+</div>
+</div>
+<!-- Navigation -->
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-4 p-3 neo-border bg-primary neo-shadow font-bold" href="#">
+<span class="material-symbols-outlined">dashboard</span> Dashboard
+                </a>
+<a class="flex items-center gap-4 p-3 neo-border bg-white dark:bg-zinc-900 neo-shadow font-bold hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">wallet</span> Wallet
+                </a>
+<a class="flex items-center gap-4 p-3 neo-border bg-white dark:bg-zinc-900 neo-shadow font-bold hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span> Analytics
+                </a>
+<a class="flex items-center gap-4 p-3 neo-border bg-white dark:bg-zinc-900 neo-shadow font-bold hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">description</span> Invoicing
+                </a>
+<a class="flex items-center gap-4 p-3 neo-border bg-white dark:bg-zinc-900 neo-shadow font-bold hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span> Settings
+                </a>
+</nav>
+</div>
+<button class="w-full neo-border bg-black text-white p-4 font-bold uppercase tracking-tighter neo-shadow hover:bg-zinc-800 neo-shadow-active">
+            New Payout Request
+        </button>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col p-8 overflow-y-auto">
+<!-- Top Nav -->
+<header class="flex justify-between items-center mb-10">
+<div class="flex-1 max-w-xl">
+<div class="relative">
+<input class="w-full neo-border p-4 pl-12 bg-white dark:bg-zinc-900 focus:ring-0 focus:border-black neo-shadow text-lg font-medium" placeholder="Search transactions..." type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2">search</span>
+</div>
+</div>
+<div class="flex items-center gap-4 ml-8">
+<button class="neo-border bg-neo-cyan p-4 neo-shadow neo-shadow-active">
+<span class="material-symbols-outlined text-black">notifications</span>
+</button>
+<button class="neo-border bg-white dark:bg-zinc-900 p-4 neo-shadow neo-shadow-active">
+<span class="material-symbols-outlined dark:text-white">help</span>
+</button>
+</div>
+</header>
+<!-- Stats Section -->
+<section class="mb-12">
+<div class="flex flex-col gap-6">
+<div class="neo-border bg-white dark:bg-zinc-900 p-10 neo-shadow-lg flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div>
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] mb-4 text-zinc-500">Current Vault Balance</h2>
+<h3 class="text-7xl font-extrabold tracking-tighter">$142,500.00</h3>
+<div class="mt-4 flex items-center gap-2 text-green-600 font-bold">
+<span class="material-symbols-outlined">trending_up</span>
+<span>+12.4% vs last month</span>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="neo-border bg-neo-cyan p-6 neo-shadow text-center min-w-[160px]">
+<p class="text-xs font-bold uppercase mb-2">Growth</p>
+<p class="text-3xl font-black">+4.2k</p>
+</div>
+<div class="neo-border bg-primary p-6 neo-shadow text-center min-w-[160px]">
+<p class="text-xs font-bold uppercase mb-2">Pending</p>
+<p class="text-3xl font-black">$8.2k</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+<!-- Transaction List -->
+<div class="lg:col-span-2">
+<div class="flex justify-between items-end mb-6 px-2">
+<h2 class="text-3xl font-black uppercase italic">Recent Flow</h2>
+<a class="font-bold underline decoration-4 underline-offset-4 decoration-primary" href="#">View All History</a>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Transaction Card 1 -->
+<div class="neo-border bg-white dark:bg-zinc-900 p-6 neo-shadow-lg flex items-center justify-between group hover:-translate-y-1 transition-transform">
+<div class="flex items-center gap-4">
+<div class="size-14 neo-border bg-neo-cyan flex items-center justify-center neo-shadow">
+<span class="material-symbols-outlined text-black !text-3xl">token</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">Ethereum Royalties</h4>
+<p class="text-sm font-medium text-zinc-500">Oct 24, 2023 • 14:02</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="text-2xl font-black">+$4,250.00</span>
+<span class="neo-border bg-primary px-3 py-0.5 text-xs font-black uppercase tracking-widest text-black">Royalties</span>
+</div>
+</div>
+<!-- Transaction Card 2 -->
+<div class="neo-border bg-white dark:bg-zinc-900 p-6 neo-shadow-lg flex items-center justify-between group hover:-translate-y-1 transition-transform">
+<div class="flex items-center gap-4">
+<div class="size-14 neo-border bg-neo-magenta flex items-center justify-center neo-shadow">
+<span class="material-symbols-outlined text-black !text-3xl">campaign</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">TechBrand Sponsorship</h4>
+<p class="text-sm font-medium text-zinc-500">Oct 22, 2023 • 09:15</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="text-2xl font-black">+$12,000.00</span>
+<span class="neo-border bg-neo-cyan px-3 py-0.5 text-xs font-black uppercase tracking-widest text-black">Sponsorship</span>
+</div>
+</div>
+<!-- Transaction Card 3 -->
+<div class="neo-border bg-white dark:bg-zinc-900 p-6 neo-shadow-lg flex items-center justify-between group hover:-translate-y-1 transition-transform">
+<div class="flex items-center gap-4">
+<div class="size-14 neo-border bg-primary flex items-center justify-center neo-shadow">
+<span class="material-symbols-outlined text-black !text-3xl">subscriptions</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">Ad Revenue Share</h4>
+<p class="text-sm font-medium text-zinc-500">Oct 20, 2023 • 18:45</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="text-2xl font-black">+$1,120.50</span>
+<span class="neo-border bg-neo-magenta px-3 py-0.5 text-xs font-black uppercase tracking-widest text-black">Ad Revenue</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Card: Quick Stats / Card -->
+<div class="flex flex-col gap-8">
+<div class="neo-border bg-black p-8 neo-shadow-lg text-white">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined !text-4xl text-primary">credit_card</span>
+<p class="font-bold italic">VAULT-X PRESTIGE</p>
+</div>
+<p class="text-sm uppercase tracking-[0.3em] font-medium opacity-60 mb-2">Card Number</p>
+<p class="text-2xl font-bold tracking-widest mb-8">4452 •••• •••• 9901</p>
+<div class="flex justify-between items-end">
+<div>
+<p class="text-[10px] uppercase font-bold opacity-60">Holder</p>
+<p class="font-bold">JORDAN NOMAD</p>
+</div>
+<div class="bg-primary text-black px-4 py-1 neo-border font-black text-xs">GOLD TIER</div>
+</div>
+</div>
+<div class="neo-border bg-white dark:bg-zinc-900 p-6 neo-shadow">
+<h3 class="font-black uppercase italic mb-4 text-xl">Tax Reserved (15%)</h3>
+<div class="w-full bg-zinc-200 dark:bg-zinc-800 h-8 neo-border relative overflow-hidden">
+<div class="bg-neo-cyan h-full neo-border" style="width: 65%;"></div>
+</div>
+<p class="mt-4 font-bold text-lg">$21,375.00 reserved</p>
+<p class="text-xs font-medium text-zinc-500 uppercase mt-1">Automatic withholding enabled</p>
+</div>
+<div class="neo-border bg-neo-magenta p-6 neo-shadow flex flex-col items-center gap-4">
+<h3 class="font-black text-center text-xl uppercase italic">Ready for Payout?</h3>
+<p class="text-center font-bold text-sm">You have $8,230.00 available to bridge now.</p>
+<button class="neo-border bg-black text-white px-8 py-3 font-bold uppercase neo-shadow neo-shadow-active w-full">Bridge Funds</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
