@@ -22,7 +22,7 @@ export default function Home() {
               <div className="inline-block bg-black text-white px-4 py-1 self-start font-bold uppercase tracking-[0.2em] text-xs">
                 The Global Financial Engine
               </div>
-              <h1 className="text-6xl md:text-8xl lg:text-[100px] font-black leading-[0.9] tracking-tighter uppercase italic break-words">
+              <h1 className="text-5xl md:text-8xl lg:text-[100px] font-black leading-[0.9] tracking-tighter uppercase italic break-words">
                 Vault-X: <br/>
                 <span className="text-primary" style={{ WebkitTextStroke: "3px black" }}>Banking</span> <br/>
                 For The <br/>
@@ -45,7 +45,7 @@ export default function Home() {
             <div className="relative">
               <div className="bg-white dark:bg-zinc-900 border-4 border-black p-8 neo-shadow relative z-10">
                 <div className="flex justify-between items-start mb-12">
-                  <h3 className="text-4xl font-black uppercase tracking-tighter">Live Network</h3>
+                  <h3 className="text-3xl sm:text-4xl font-black uppercase tracking-tighter">Live Network</h3>
                   <div className="flex gap-2">
                     <span className="w-3 h-3 bg-red-500 border-2 border-black rounded-full"></span>
                     <span className="w-3 h-3 bg-yellow-400 border-2 border-black rounded-full"></span>
@@ -55,7 +55,7 @@ export default function Home() {
                 <div className="space-y-8">
                   <div className="flex flex-col gap-2">
                     <p className="uppercase font-bold text-xs tracking-widest opacity-60">Total Processed</p>
-                    <p className="text-5xl font-black tracking-tighter">$200,458,912.00</p>
+                    <p className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tighter break-all">$200,458,912.00</p>
                   </div>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="border-2 border-black p-4 bg-primary/10">

@@ -11,7 +11,7 @@ export default function Manifesto() {
         {/* Hero Section */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-0 border-4 border-brutalist-black">
           <div className="lg:col-span-8 p-8 md:p-16 border-b-4 lg:border-b-0 lg:border-r-4 border-brutalist-black flex flex-col justify-center">
-            <h1 className="font-mega text-5xl md:text-8xl font-black leading-none uppercase tracking-tighter mb-8">
+            <h1 className="font-mega text-4xl sm:text-5xl md:text-8xl font-black leading-none uppercase tracking-tighter mb-8">
               Banks are a <span className="bg-primary px-2">legacy bug.</span><br/>
               We are the patch.
             </h1>
@@ -36,8 +36,9 @@ export default function Manifesto() {
         </section>
         
         {/* Ticker Tape */}
-        <div className="kinetic-scroll my-12 bg-brutalist-black text-white py-4 transform -rotate-1">
-          <div className="flex gap-12 text-3xl font-black uppercase tracking-widest animate-none">
+        <div className="overflow-hidden py-4 my-12">
+          <div className="kinetic-scroll bg-brutalist-black text-white py-4 transform -rotate-1">
+            <div className="flex gap-12 text-3xl font-black uppercase tracking-widest animate-none">
             <span>Decentralized Economy</span>
             <span className="text-primary">★</span>
             <span>No Borders</span>
@@ -49,6 +50,7 @@ export default function Manifesto() {
             <span>Decentralized Economy</span>
           </div>
         </div>
+      </div>
         
         {/* Manifesto Philosophy */}
         <section className="mb-24">

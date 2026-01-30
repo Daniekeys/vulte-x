@@ -10,16 +10,16 @@ export default function Pricing() {
       <main className="max-w-[1280px] mx-auto px-6 py-12 md:py-20 flex-grow">
         {/* Page Heading */}
         <div className="flex flex-col items-center text-center mb-16 gap-6">
-          <h2 className="font-mega text-4xl md:text-6xl font-black uppercase leading-none tracking-tighter max-w-4xl">
+          <h2 className="font-mega text-3xl md:text-6xl font-black uppercase leading-none tracking-tighter max-w-4xl">
             Power Up Your <span className="bg-primary px-2">Global Wealth</span>
           </h2>
           <p className="text-xl font-medium max-w-2xl text-zinc-600 dark:text-zinc-400">
             Transparent pricing for the next generation of digital creators and nomads. No hidden fees, no bullshit.
           </p>
           {/* Segmented Buttons */}
-          <div className="neo-border p-1 bg-white dark:bg-zinc-800 flex items-center gap-1 mt-4 shadow-neobrutal">
-            <button className="bg-primary px-8 py-3 font-black uppercase text-sm border-2 border-black text-black">Monthly</button>
-            <button className="px-8 py-3 font-black uppercase text-sm hover:bg-zinc-100 dark:hover:bg-zinc-700">Yearly (-20%)</button>
+          <div className="neo-border p-1 bg-white dark:bg-zinc-800 flex flex-col sm:flex-row items-center gap-1 mt-4 shadow-neobrutal w-full sm:w-auto">
+            <button className="bg-primary px-8 py-3 font-black uppercase text-sm border-2 border-black text-black w-full sm:w-auto">Monthly</button>
+            <button className="px-8 py-3 font-black uppercase text-sm hover:bg-zinc-100 dark:hover:bg-zinc-700 w-full sm:w-auto">Yearly (-20%)</button>
           </div>
         </div>
         
@@ -144,8 +144,8 @@ export default function Pricing() {
         </div>
         
         {/* Comparison Table */}
-        <div className="overflow-x-auto">
-          <table className="w-full neo-border border-collapse text-left bg-white dark:bg-zinc-900">
+        <div className="overflow-x-auto max-w-full">
+          <table className="w-full neo-border border-collapse text-left bg-white dark:bg-zinc-900 min-w-[600px]">
             <thead>
               <tr className="neo-border bg-zinc-100 dark:bg-zinc-800">
                 <th className="p-6 font-mega text-sm uppercase">Feature</th>
